@@ -173,8 +173,6 @@ A selection of repositories that demonstrate different parts of my engineering w
   <a href="https://qurbanportfolio.vercel.app/"><img src="https://img.shields.io/badge/Explore%20Portfolio-1677A8?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio" /></a>
   <a href="https://linkedin.com/in/qurban015"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="mailto:qurbanhanif120@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-BB4B4B?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
-  <br/><br/>
-  <a href="https://github.com/qurban7860">github.com/qurban7860</a>
 </div>
 
 <div align="center">
